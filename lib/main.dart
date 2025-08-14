@@ -96,7 +96,7 @@ class _MusicPlayerScreenState extends State<MusicPlayerScreen>
       artist: "Mora Ft. Jhay Cortez",
       path: "assets/audio/Mora Ft. Jhay Cortez - Memorias.mp3",
       coverAsset: "assets/images/Microdosis.jpg",
-    ),
+    )
   ];
 
   @override
